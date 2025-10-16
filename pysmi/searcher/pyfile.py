@@ -9,7 +9,8 @@ import sys
 import time
 import struct
 try:
-    import importlib
+    import importlib.machinery
+    import importlib.util
 
     try:
         PY_MAGIC_NUMBER = importlib.util.MAGIC_NUMBER

@@ -10,7 +10,7 @@ import tempfile
 import py_compile
 
 try:
-    import importlib
+    import importlib.machinery
 
     try:
         SOURCE_SUFFIXES = importlib.machinery.SOURCE_SUFFIXES

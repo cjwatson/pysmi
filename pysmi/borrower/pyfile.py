@@ -5,7 +5,7 @@
 # License: http://snmplabs.com/pysmi/license.html
 #
 try:
-    import importlib
+    import importlib.machinery
 
     try:
         SOURCE_SUFFIXES = importlib.machinery.SOURCE_SUFFIXES
